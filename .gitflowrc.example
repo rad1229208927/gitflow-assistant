@@ -1,0 +1,40 @@
+{
+  "defaultBranch": "main",
+  "branchPrefix": {
+    "feature": "feat",
+    "bugfix": "fix",
+    "hotfix": "hotfix"
+  },
+  "commit": {
+    "types": ["feat", "fix", "docs", "style", "refactor", "test", "chore", "perf", "ci", "build", "revert"],
+    "scopes": ["auth", "api", "ui", "core", "config", "deps"]
+  },
+  "changelog": {
+    "file": "CHANGELOG.md",
+    "sections": {
+      "feat": "🚀 Features",
+      "fix": "🐛 Bug Fixes",
+      "docs": "📚 Documentation",
+      "refactor": "♻️ Code Refactoring",
+      "perf": "⚡ Performance Improvements",
+      "chore": "🔧 Chores"
+    },
+    "includeBreaking": true
+  },
+  "pr": {
+    "template": ".github/PULL_REQUEST_TEMPLATE.md",
+    "autoLink": true,
+    "requireTesting": true,
+    "checklist": [
+      "Code follows project guidelines",
+      "Self-review completed",
+      "Comments added where necessary",
+      "Tests pass"
+    ]
+  },
+  "version": {
+    "tagPrefix": "v",
+    "allowPrerelease": true,
+    "prereleaseIdentifiers": ["alpha", "beta", "rc"]
+  }
+}
